@@ -1,0 +1,140 @@
+server:
+  port: ${APP_PORT:8080}
+  servlet:
+    context-path: /
+
+spring:
+  application:
+    name: gramindhan-backend
+
+  # PostgreSQL
+  datasource:
+    url: ${POSTGRES_URL:jdbc:postgresql://localhost:5432/gramindhan}
+    username: ${POSTGRES_USER:postgres}
+    password: ${POSTGRES_PASSWORD:9775}
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      maximum-pool-size: 20
+      minimum-idle: 5
+      connection-timeout: 30000
+
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+
+  # MongoDB
+  data:
+    mongodb:
+      uri: ${MONGO_URI:mongodb://localhost:27017/gramindhan}
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: ${REDIS_PORT:6379}
+      password: ${REDIS_PASSWORD:devpassword}
+      lettuce:
+        pool:
+          max-active: 16
+          max-idle: 8
+          min-idle: 4
+
+  # Flyway
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+    baseline-on-migrate: true
+
+  # Jackson
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+    default-property-inclusion: non_null
+
+# JWT Configuration
+jwt:
+  secret: ${JWT_SECRET_KEY:}
+  expiry-ms: 28800000
+  admin-expiry-ms: 28800000
+  refresh-expiry-ms: 604800000
+
+# AI Provider Configuration
+ai:
+  primary-provider: ${AI_PRIMARY_PROVIDER:claude}
+  claude:
+    api-key: ${CLAUDE_API_KEY:}
+    base-url: https://api.anthropic.com/v1
+    model: claude-sonnet-4-20250514
+    max-tokens: 500
+    timeout-seconds: 30
+  gemini:
+    api-key: ${GEMINI_API_KEY:}
+    base-url: https://generativelanguage.googleapis.com/v1beta
+    model: gemini-2.0-flash
+    max-tokens: 500
+    timeout-seconds: 30
+
+# Bhashini (Speech API)
+bhashini:
+  api-key: ${BHASHINI_API_KEY:}
+  base-url: ${BHASHINI_BASE_URL:https://dhruva-api.bhashini.gov.in}
+  timeout-seconds: 15
+
+# IP Geolocation
+ipapi:
+  api-key: ${IPAPI_KEY:}
+  base-url: ${IPAPI_BASE_URL:https://ipapi.co}
+
+# Account Aggregator Sandbox
+aa:
+  base-url: ${AA_SANDBOX_URL:https://sandbox.finvu.in}
+  client-id: ${AA_CLIENT_ID:}
+  client-secret: ${AA_CLIENT_SECRET:}
+  redirect-uri: ${APP_BASE_URL:http://localhost:8080}/aa/callback
+  consent-expiry-days: 180
+  data-fetch-timeout-seconds: 30
+
+# Security
+security:
+  allowed-origins: ${ALLOWED_ORIGINS:http://localhost:3000,http://localhost:5173}
+
+# Resilience4j
+resilience4j:
+  circuitbreaker:
+    instances:
+      bhashini-stt:
+        failure-rate-threshold: 50
+        wait-duration-in-open-state: 30s
+        sliding-window-size: 10
+        permitted-number-of-calls-in-half-open-state: 3
+      bhashini-tts:
+        failure-rate-threshold: 50
+        wait-duration-in-open-state: 30s
+        sliding-window-size: 10
+      ai-provider:
+        failure-rate-threshold: 40
+        wait-duration-in-open-state: 60s
+        sliding-window-size: 10
+      ipapi:
+        failure-rate-threshold: 60
+        wait-duration-in-open-state: 120s
+        sliding-window-size: 5
+
+# Logging (dev uses human-readable; prod profile uses JSON — see application-prod.yml)
+logging:
+  level:
+    com.gramindhan: INFO
+    org.springframework.security: WARN
+    org.hibernate.SQL: WARN
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+
+# SpringDoc / Swagger
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    enabled: ${SWAGGER_ENABLED:false}

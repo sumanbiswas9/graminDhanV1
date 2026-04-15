@@ -1,0 +1,75 @@
+{
+  "app": {
+    "name": "GraminDhan AI",
+    "tagline": "Aapan paisa ke samajhi."
+  },
+  "chat": {
+    "placeholder": "Hiyan likhi ya mic dabai...",
+    "quickChips": ["FD ka hola?", "Paisa safe ba?", "Ketna byaaj mili?"],
+    "sending": "Bheji jaat ba...",
+    "errorFallback": "Maafi chahit baani, abhi hamra se baat naikhe ho paat. Tani der baad phir koshish karin.",
+    "voiceHint": "Bolai ke liye dabai aur pakri"
+  },
+  "booking": {
+    "title": "FD Book Karin",
+    "step1": { "header": "Raua ketna paisa lagawa chahati?", "confirm": "Aage Badi", "minHint": "Kam se kam ₹1,000" },
+    "step2": { "header": "Ketna time ke liye lagawa?", "confirm": "Aage Badi", "hint": "Samay chuni" },
+    "step3": { "header": "Byaaj kab chahii?", "confirm": "Aage Badi", "monthly": "Har mahina", "quarterly": "Har 3 mahina", "atMaturity": "Ant mein" },
+    "step4": { "header": "KYC documents taiyar ba?", "confirm": "Aage Badi", "kycHint": "Aadhaar aur PAN card chahii" },
+    "step5": { "header": "Booking pakka karin!", "confirm": "Booking Pakka Karin", "summary": "Booking ke Summary" },
+    "confirmed": "Booking Pakka Ho Gail!",
+    "visitBranch": "Najdeeki branch pe jain",
+    "abandon": "Booking Cancel",
+    "abandonConfirm": "Ka sachmuch cancel karba?"
+  },
+  "calculator": {
+    "title": "FD Calculator",
+    "amount": "Rashi",
+    "duration": "Samay",
+    "youWillEarn": "Raua ke mili",
+    "interestEarned": "Byaaj kamayi",
+    "seniorBonus": "Buzurg bonus",
+    "equivalent": "Matlab e hoi"
+  },
+  "comparator": {
+    "title": "Aapan Paas Ke Bank Compare Karin",
+    "bestRate": "Sabse Jaada Rate",
+    "mostTrusted": "Sabse Bharosemand",
+    "reliable": "Sabse Vishwasniya",
+    "branches": "branch paas mein",
+    "noBranches": "Raua ke shehar mein branch naikhe"
+  },
+  "quiz": {
+    "title": "Ka FD Sahi Ba?",
+    "startQuiz": "Quiz Shuru Karin",
+    "result": "Hamaar Salah"
+  },
+  "dicgc": {
+    "badge": "Sarkar ke guarantee — ₹5 lakh le surakshit",
+    "detail": "DICGC har depositor ke har bank mein ₹5 lakh tak bima deta ba. E sarkar ke guarantee ba."
+  },
+  "nirakshar": {
+    "title": "Aasaan Mode",
+    "activate": "Aasaan Mode Chalain",
+    "deactivate": "Normal Mode Chalain",
+    "suggestion": "Likhay mein dikkat? Aasaan Mode try karin — sirf icon aur awaaz se kaam!"
+  },
+  "share": {
+    "whatsapp": "WhatsApp pe Share Karin",
+    "download": "Photo Save Karin",
+    "title": "Aapan FD Summary Share Karin"
+  },
+  "notifications": {
+    "reminderSet": "Maturity reminder lagay dihle ba!",
+    "nomineeReminder": "Nominee ke naam daalal mat bhoolin"
+  },
+  "disclaimer": "E platform sirf jaankari ke khaatir ba. E financial advice naikhe. FD book kare se pehle aapan bank se confirm karin.",
+  "errors": {
+    "generic": "Kuchh galat bhail. Phir koshish karin.",
+    "voiceUnavailable": "E ghari voice kaam na karata. Text mein likhi.",
+    "networkOffline": "Internet naikhe — tani der baad phir koshish karab.",
+    "sessionExpired": "Session khatam. Naya shuru ho rahal ba.",
+    "bookingFailed": "Booking fail bhail. Phir koshish karin.",
+    "micDenied": "Microphone ke permission dein."
+  }
+}

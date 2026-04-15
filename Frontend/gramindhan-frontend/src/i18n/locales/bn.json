@@ -1,0 +1,75 @@
+{
+  "app": {
+    "name": "GraminDhan AI",
+    "tagline": "Apnar taka bujhun."
+  },
+  "chat": {
+    "placeholder": "Ekhane likhun ba mic tipun...",
+    "quickChips": ["FD ki?", "Taka surakshito ache?", "Koto sud milbe?"],
+    "sending": "Pathano hochhe...",
+    "errorFallback": "Durgaprity, ei muhurte ami ei bishaye kotha bolte parchi na. Pore abar cheshta koren.",
+    "voiceHint": "Bolte tipun ebong dhorun"
+  },
+  "booking": {
+    "title": "FD Book Korun",
+    "step1": { "header": "Kitotuku poriman?", "confirm": "Porer Dhaap", "minHint": "Sorbonimno ₹1,000" },
+    "step2": { "header": "Koto din-er jonyo?", "confirm": "Porer Dhaap", "hint": "Somoy chunun" },
+    "step3": { "header": "Suder kokhon chaan?", "confirm": "Porer Dhaap", "monthly": "Proti maas", "quarterly": "Proti 3 maas", "atMaturity": "Sheshe" },
+    "step4": { "header": "KYC toiri ache?", "confirm": "Porer Dhaap", "kycHint": "Aadhaar ebong PAN card dorkar" },
+    "step5": { "header": "Booking nishchit korun!", "confirm": "Booking Nishchit Korun", "summary": "Booking-er Sarangsho" },
+    "confirmed": "Booking Nishchit Hoyeche!",
+    "visitBranch": "Kachher branch-e jan",
+    "abandon": "Booking Batal",
+    "abandonConfirm": "Apni ki sachyi batal korte chan?"
+  },
+  "calculator": {
+    "title": "FD Calculator",
+    "amount": "Poriman",
+    "duration": "Somoy",
+    "youWillEarn": "Apni paben",
+    "interestEarned": "Suder aay",
+    "seniorBonus": "Jyeshtha bonus",
+    "equivalent": "Mane eta holo"
+  },
+  "comparator": {
+    "title": "Apnar Kachher Bank Tulona Korun",
+    "bestRate": "Sorbochcho Rate",
+    "mostTrusted": "Sorbochcho Bishwashjogyo",
+    "reliable": "Sorbochcho Nirbhorjogyo",
+    "branches": "branch kachhe",
+    "noBranches": "Apnar shohor-e branch nei"
+  },
+  "quiz": {
+    "title": "FD Ki Apnar Jonyo Thik?",
+    "startQuiz": "Quiz Shuru Korun",
+    "result": "Amader Poramorsho"
+  },
+  "dicgc": {
+    "badge": "Sorkar-er guarantee — ₹5 lakh porjonto surakshito",
+    "detail": "DICGC protyek thevaidaar-ke protyek bank-e ₹5 lakh porjonto bima dey. Eta sorkar-er guarantee."
+  },
+  "nirakshar": {
+    "title": "Sohoj Mode",
+    "activate": "Sohoj Mode Chalun",
+    "deactivate": "Normal Mode Chalun",
+    "suggestion": "Likhte oshubidhaa? Sohoj Mode try korun — shudhu icon aar gola diye kaj!"
+  },
+  "share": {
+    "whatsapp": "WhatsApp-e Share Korun",
+    "download": "Photo Save Korun",
+    "title": "Apnar FD Summary Share Korun"
+  },
+  "notifications": {
+    "reminderSet": "Maturity reminder set hoyeche!",
+    "nomineeReminder": "Nominee-r naam dite bhulben na"
+  },
+  "disclaimer": "Ei platform shudhu tothyo-r jonyo. Eta kono financial poramorsho noy. FD book korar aage apnar bank theke nishchit korun.",
+  "errors": {
+    "generic": "Kichu bhul hoyeche. Abar cheshta korun.",
+    "voiceUnavailable": "Ekhon voice kaj korchhe na. Text-e likhun.",
+    "networkOffline": "Internet nei — kichchukkhon pore abar cheshta korbo.",
+    "sessionExpired": "Session shesh. Notun shuru hochhe.",
+    "bookingFailed": "Booking byortho hoyeche. Abar cheshta korun.",
+    "micDenied": "Microphone-er onumoti din."
+  }
+}

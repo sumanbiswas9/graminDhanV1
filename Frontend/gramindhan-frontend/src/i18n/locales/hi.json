@@ -1,0 +1,75 @@
+{
+  "app": {
+    "name": "GraminDhan AI",
+    "tagline": "Apne paison ko samajhein."
+  },
+  "chat": {
+    "placeholder": "Yahan likhein ya mic dabaein...",
+    "quickChips": ["FD kya hai?", "Paisa safe hai?", "Byaaj kitna milega?"],
+    "sending": "Bhej rahe hain...",
+    "errorFallback": "Maafi chaahenge, abhi jawab nahi de pa rahe. Thodi der baad dobara koshish karein.",
+    "voiceHint": "Bolne ke liye dabaein aur pakdein"
+  },
+  "booking": {
+    "title": "FD Book Karein",
+    "step1": { "header": "Aap kitna paisa lagana chahte ho?", "confirm": "Aage Badho", "minHint": "Kam se kam ₹1,000" },
+    "step2": { "header": "Kitne time ke liye lagana hai?", "confirm": "Aage Badho", "hint": "Samay chunein" },
+    "step3": { "header": "Byaaj kab chahiye?", "confirm": "Aage Badho", "monthly": "Har mahine", "quarterly": "Har 3 mahine", "atMaturity": "Ant mein" },
+    "step4": { "header": "KYC documents ready hain?", "confirm": "Aage Badho", "kycHint": "Aadhaar aur PAN card chahiye" },
+    "step5": { "header": "Booking confirm karein!", "confirm": "Booking Pakka Karein", "summary": "Booking ka Summary" },
+    "confirmed": "Booking Pakki Ho Gayi!",
+    "visitBranch": "Najdeeki branch par jaayein",
+    "abandon": "Booking Cancel",
+    "abandonConfirm": "Kya aap sach mein cancel karna chahte hain?"
+  },
+  "calculator": {
+    "title": "FD Calculator",
+    "amount": "Rashi",
+    "duration": "Samay",
+    "youWillEarn": "Aapko milega",
+    "interestEarned": "Byaaj kamayi",
+    "seniorBonus": "Buzurg bonus",
+    "equivalent": "Matlab ye hoga"
+  },
+  "comparator": {
+    "title": "Aapke Paas Ke Bank Compare Karein",
+    "bestRate": "Sabse Zyada Rate",
+    "mostTrusted": "Sabse Bharosemand",
+    "reliable": "Sabse Vishwasniya",
+    "branches": "branch paas mein",
+    "noBranches": "Aapke shehar mein branch nahi hai"
+  },
+  "quiz": {
+    "title": "Kya FD Sahi Hai?",
+    "startQuiz": "Quiz Shuru Karein",
+    "result": "Hamari Salah"
+  },
+  "dicgc": {
+    "badge": "Sarkar ki guarantee — ₹5 lakh tak surakshit",
+    "detail": "DICGC har depositor ko har bank mein ₹5 lakh tak ka bima deta hai. Ye sarkar ki guarantee hai."
+  },
+  "nirakshar": {
+    "title": "Aasaan Mode",
+    "activate": "Aasaan Mode Chalayein",
+    "deactivate": "Normal Mode Chalayein",
+    "suggestion": "Likhne mein dikkat? Aasaan Mode try karein — sirf icon aur awaaz se kaam!"
+  },
+  "share": {
+    "whatsapp": "WhatsApp pe Share Karein",
+    "download": "Photo Save Karein",
+    "title": "Apni FD Summary Share Karein"
+  },
+  "notifications": {
+    "reminderSet": "Maturity reminder set ho gaya!",
+    "nomineeReminder": "Nominee ka naam daalna mat bhoolein"
+  },
+  "disclaimer": "Yeh platform sirf jaankari ke liye hai. Yeh financial advice nahi hai. FD book karne se pehle apne bank se confirm karein.",
+  "errors": {
+    "generic": "Kuch galat ho gaya. Dobara koshish karein.",
+    "voiceUnavailable": "Abhi voice kaam nahi kar rahi. Text mein likhein.",
+    "networkOffline": "Internet nahi hai — thodi der mein dobara koshish karenge.",
+    "sessionExpired": "Session khatam. Naya shuru kar rahe hain.",
+    "bookingFailed": "Booking fail ho gayi. Dobara koshish karein.",
+    "micDenied": "Microphone ki permission dein."
+  }
+}

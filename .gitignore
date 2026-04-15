@@ -1,0 +1,130 @@
+# ============================================
+# GraminDhan AI — Root .gitignore
+# ============================================
+
+# -----------------------------------------------
+# SECRETS & ENVIRONMENT (NEVER COMMIT THESE)
+# -----------------------------------------------
+.env
+.env.*
+!.env.example
+*.secret
+*.pem
+*.key
+*.jks
+*.p12
+*.pfx
+
+# -----------------------------------------------
+# JAVA / SPRING BOOT
+# -----------------------------------------------
+**/target/
+**/*.class
+**/*.jar
+!**/lib/*.jar
+**/*.war
+**/*.ear
+**/*.nar
+**/hs_err_pid*
+**/.mvn/wrapper/maven-wrapper.jar
+
+# Spring Boot specific
+**/HELP.md
+**/spring-shell.log
+
+# -----------------------------------------------
+# LOCAL MAVEN INSTALLATION (tools directory)
+# -----------------------------------------------
+Backend/tools/
+
+# -----------------------------------------------
+# NODE / NPM / FRONTEND
+# -----------------------------------------------
+**/node_modules/
+**/dist/
+**/dist-ssr/
+**/.vite/
+**/.cache/
+
+# Vite / PWA build output
+**/public/sw.js
+**/public/workbox-*.js
+**/public/sw.js.map
+
+# npm / yarn / pnpm
+**/.npm
+**/.yarn/
+**/yarn-error.log
+**/npm-debug.log*
+**/pnpm-debug.log*
+**/lerna-debug.log*
+
+# -----------------------------------------------
+# IDE & EDITOR FILES
+# -----------------------------------------------
+# IntelliJ IDEA
+**/.idea/
+**/*.iml
+**/*.ipr
+**/*.iws
+**/out/
+
+# VS Code
+**/.vscode/
+!**/.vscode/extensions.json
+
+# Eclipse
+**/.classpath
+**/.project
+**/.settings/
+**/bin/
+
+# NetBeans
+**/nbproject/private/
+**/nbbuild/
+**/nbdist/
+**/.nb-gradle/
+
+# -----------------------------------------------
+# OS GENERATED FILES
+# -----------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# -----------------------------------------------
+# LOGS & TEMP FILES
+# -----------------------------------------------
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# -----------------------------------------------
+# DOCKER
+# -----------------------------------------------
+# Keep docker-compose.yml but ignore override files
+docker-compose.override.yml
+docker-compose.local.yml
+
+# -----------------------------------------------
+# COVERAGE & TEST REPORTS
+# -----------------------------------------------
+**/coverage/
+**/.nyc_output/
+**/test-results/
+**/surefire-reports/
+
+# -----------------------------------------------
+# TYPESCRIPT BUILD INFO
+# -----------------------------------------------
+**/*.tsbuildinfo
+**/node_modules/.tmp/

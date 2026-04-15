@@ -1,0 +1,75 @@
+{
+  "app": {
+    "name": "GraminDhan AI",
+    "tagline": "Understand your money. Vernacular FD Advisor."
+  },
+  "chat": {
+    "placeholder": "Type here or press mic...",
+    "quickChips": ["What is an FD?", "Is my money safe?", "How much interest will I get?"],
+    "sending": "Sending...",
+    "errorFallback": "Sorry, unable to respond right now. Please try again shortly.",
+    "voiceHint": "Tap and hold to speak"
+  },
+  "booking": {
+    "title": "Book Your FD",
+    "step1": { "header": "How much money do you want to invest?", "confirm": "Next", "minHint": "Minimum ₹1,000" },
+    "step2": { "header": "For how long?", "confirm": "Next", "hint": "Choose duration" },
+    "step3": { "header": "When do you want interest?", "confirm": "Next", "monthly": "Monthly", "quarterly": "Quarterly", "atMaturity": "At Maturity" },
+    "step4": { "header": "Are your KYC documents ready?", "confirm": "Next", "kycHint": "Aadhaar and PAN card required" },
+    "step5": { "header": "Confirm your booking!", "confirm": "Confirm Booking", "summary": "Booking Summary" },
+    "confirmed": "Booking Confirmed!",
+    "visitBranch": "Visit nearest branch",
+    "abandon": "Cancel Booking",
+    "abandonConfirm": "Are you sure you want to cancel?"
+  },
+  "calculator": {
+    "title": "FD Calculator",
+    "amount": "Amount",
+    "duration": "Duration",
+    "youWillEarn": "You will earn",
+    "interestEarned": "Interest earned",
+    "seniorBonus": "Senior citizen bonus",
+    "equivalent": "That's equal to"
+  },
+  "comparator": {
+    "title": "Compare Banks Near You",
+    "bestRate": "Best Rate",
+    "mostTrusted": "Most Trusted",
+    "reliable": "Most Reliable",
+    "branches": "branches nearby",
+    "noBranches": "No branch in your city"
+  },
+  "quiz": {
+    "title": "Is FD Right for You?",
+    "startQuiz": "Take the Quiz",
+    "result": "Our Recommendation"
+  },
+  "dicgc": {
+    "badge": "Government guarantee — Safe up to ₹5 lakh",
+    "detail": "DICGC insures each depositor up to ₹5 lakh per bank. This is a government guarantee."
+  },
+  "nirakshar": {
+    "title": "Easy Mode",
+    "activate": "Switch to Easy Mode",
+    "deactivate": "Switch to Normal Mode",
+    "suggestion": "Having trouble typing? Try Easy Mode — just use icons and voice!"
+  },
+  "share": {
+    "whatsapp": "Share on WhatsApp",
+    "download": "Save Image",
+    "title": "Share Your FD Summary"
+  },
+  "notifications": {
+    "reminderSet": "Maturity reminder has been set!",
+    "nomineeReminder": "Don't forget to add a nominee to your FD"
+  },
+  "disclaimer": "This platform is for informational purposes only. This is not financial advice. Please confirm with your bank before booking an FD.",
+  "errors": {
+    "generic": "Something went wrong. Please try again.",
+    "voiceUnavailable": "Voice is currently unavailable. Please type.",
+    "networkOffline": "No internet — will try again in a moment.",
+    "sessionExpired": "Session expired. Starting fresh.",
+    "bookingFailed": "Booking failed. Please try again.",
+    "micDenied": "Microphone access denied. Please allow permissions."
+  }
+}

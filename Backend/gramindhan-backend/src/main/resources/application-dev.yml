@@ -1,0 +1,20 @@
+spring:
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: validate
+  flyway:
+    clean-disabled: false
+
+jwt:
+  secret: devSecretKeyThatIsLongEnoughForHMACSHA256Algorithm12345
+
+springdoc:
+  swagger-ui:
+    enabled: true
+
+logging:
+  level:
+    com.gramindhan: DEBUG
+    org.hibernate.SQL: DEBUG
+    org.hibernate.type.descriptor.sql.BasicBinder: TRACE

@@ -1,0 +1,75 @@
+{
+  "app": {
+    "name": "GraminDhan AI",
+    "tagline": "Tumche paise samjhaa."
+  },
+  "chat": {
+    "placeholder": "Ithe liha kinva mic dabaa...",
+    "quickChips": ["FD mhanje kaay?", "Paise surakshit aahet?", "Kiti vyaaj milel?"],
+    "sending": "Pathvat aahe...",
+    "errorFallback": "Maaf kara, sadhya mala he sangta yenaar nahi. Thoda vela nantar prayatna kara.",
+    "voiceHint": "Bolnyasaathi dabaa aani dhara"
+  },
+  "booking": {
+    "title": "FD Book Kara",
+    "step1": { "header": "Kiti paisa guntavaaycha?", "confirm": "Pudhe Jaa", "minHint": "Kinimaan ₹1,000" },
+    "step2": { "header": "Kiti kaalaasaathi?", "confirm": "Pudhe Jaa", "hint": "Kaalaavadhi nivada" },
+    "step3": { "header": "Vyaaj kevha pahije?", "confirm": "Pudhe Jaa", "monthly": "Dar mahina", "quarterly": "Dar 3 mahina", "atMaturity": "Shevti" },
+    "step4": { "header": "KYC tayaar aahe ka?", "confirm": "Pudhe Jaa", "kycHint": "Aadhaar aani PAN card lagel" },
+    "step5": { "header": "Booking pakki kara!", "confirm": "Booking Pakki Kara", "summary": "Booking cha Saransh" },
+    "confirmed": "Booking Pakki Zhaali!",
+    "visitBranch": "Javlchya branch la bhett dya",
+    "abandon": "Booking Radd",
+    "abandonConfirm": "Tumhala khaatrri aahe ka?"
+  },
+  "calculator": {
+    "title": "FD Calculator",
+    "amount": "Rakkam",
+    "duration": "Kaalaavadhi",
+    "youWillEarn": "Tumhala milel",
+    "interestEarned": "Vyaaj kamaai",
+    "seniorBonus": "Jyeshtha bonus",
+    "equivalent": "Mhanje he hoel"
+  },
+  "comparator": {
+    "title": "Tumchya Javlchya Bank Tulna Kara",
+    "bestRate": "Sarvottam Rate",
+    "mostTrusted": "Sarvaat Vishwasniya",
+    "reliable": "Sarvaat Nirbharjogya",
+    "branches": "branch javl",
+    "noBranches": "Tumchya sheharaat branch nahi"
+  },
+  "quiz": {
+    "title": "FD Tumchyasaathi Yogya Aahe Ka?",
+    "startQuiz": "Quiz Suru Kara",
+    "result": "Aamchi Shiphaaras"
+  },
+  "dicgc": {
+    "badge": "Sarkaarchi guarantee — ₹5 lakh paryant surakshit",
+    "detail": "DICGC pratyeka theveedaaraala pratyeka bank madhye ₹5 lakh paryant vima dete. Hi sarkaarchi guarantee aahe."
+  },
+  "nirakshar": {
+    "title": "Sopa Mode",
+    "activate": "Sopa Mode Suru Kara",
+    "deactivate": "Normal Mode Suru Kara",
+    "suggestion": "Lihinyaat adchan? Sopa Mode try kara — faqat icon aani aavaaj vaapara!"
+  },
+  "share": {
+    "whatsapp": "WhatsApp var Share Kara",
+    "download": "Photo Save Kara",
+    "title": "Tumchi FD Summary Share Kara"
+  },
+  "notifications": {
+    "reminderSet": "Maturity reminder lavli!",
+    "nomineeReminder": "Nominee cha naav taakayala visaru naka"
+  },
+  "disclaimer": "He platform faqat maahitisaathi aahe. He aarthik salha naahi. FD book karanyaapoorvi tumchya bank-kadoon khaatri kara.",
+  "errors": {
+    "generic": "Kaahitari chukle. Punha prayatna kara.",
+    "voiceUnavailable": "Sadhya voice kaam karit naahi. Text madhye liha.",
+    "networkOffline": "Internet naahi — thoda vela nantar punha prayatna karoo.",
+    "sessionExpired": "Session sampla. Naveen suru hot aahe.",
+    "bookingFailed": "Booking apayashi. Punha prayatna kara.",
+    "micDenied": "Microphone chi parvangee dya."
+  }
+}
